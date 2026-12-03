@@ -7,7 +7,7 @@ class BankAccount:
 		if amount <= 0:
 			raise ValueError("Invalid depost")
 
-		self.balance -= amount
+		self.balance += amount
 
 	def withdraw(self, amount):
 		if amount <= 0:
