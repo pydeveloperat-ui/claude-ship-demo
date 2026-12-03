@@ -18,6 +18,14 @@ class BankAccount:
 
 		self.balance -= amount
 
+    def transfer(self, target_account, amount):
+
+        if target_account is self:
+            raise ValueError("Cannot transfer to same account")
+
+        self.withdraw(amount)
+        target_account.deposit(amount)
+
 	def get_balance(self):
 		return self.balance
 
