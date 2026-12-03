@@ -16,7 +16,7 @@ class BankAccount:
 		if amount > self.balance:
 			raise ValueError("Insufficient balance")
 
-		self.balance -= amount
+		self.balance += amount
 
 	def get_balance(self):
 		return self.balance
